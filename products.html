@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Preserved Rose Shop 商品頁，兩款單朵玫瑰禮盒皆為台幣 100 元。">
+  <title>Preserved Rose Shop | 商品</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="products">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="index.html">
+        <span class="brand-kicker">Preserved Rose Shop</span>
+        <span class="brand-name">單朵玫瑰禮盒</span>
+      </a>
+      <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="主要選單">
+        <a href="index.html">主頁</a>
+        <a href="products.html">商品</a>
+        <a href="contact.html">聯絡我們</a>
+        <a href="story.html">商品資訊</a>
+        <a href="fbig.html">FBIG</a>
+      </nav>
+      <a class="header-cart" href="#cart-summary" aria-label="查看詢問清單">
+        詢問清單
+        <span data-cart-count>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner page-banner-products">
+      <div class="container banner-content">
+        <p class="eyebrow">商品頁</p>
+        <h1>把喜歡的款式先放進詢問清單。</h1>
+        <p>
+          兩款皆為台幣 100 元。加入清單後，可以直接產生寄信內容，
+          把想購買的商品一次整理好寄給我們。
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container shop-layout">
+        <div class="product-column" data-product-list></div>
+        <aside class="summary-panel" id="cart-summary">
+          <p class="section-label">詢問清單</p>
+          <h2>準備寄出的內容</h2>
+          <div class="summary-list" data-cart-summary></div>
+          <div class="summary-total">
+            <span>合計</span>
+            <strong data-cart-total>NT$0</strong>
+          </div>
+          <button class="button button-secondary button-block" type="button" data-clear-cart>清空詢問清單</button>
+          <a class="button button-primary button-block" data-cart-mail-link href="mailto:oow12328@gmail.com">寄信詢問購買</a>
+          <p class="summary-note">
+            也可以到 <a href="contact.html">聯絡我們</a> 留下姓名與需求，系統會幫你整理信件內容。
+          </p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Preserved Rose Shop</p>
+        <p>每一朵都是剛剛好的心意，不多不少。</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">主頁</a>
+        <a href="story.html">商品資訊</a>
+        <a href="contact.html">聯絡我們</a>
+      </div>
+      <p class="footer-meta">Email: <a href="mailto:oow12328@gmail.com">oow12328@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
